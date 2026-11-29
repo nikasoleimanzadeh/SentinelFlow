@@ -1,0 +1,10 @@
+{
+  "model_name": "binary_xgb_depth8",
+  "random_state": 42,
+  "decision_threshold": 0.6267276406288147,
+  "threshold_selection": "Validation operating point with approximately 5% false-positive rate",
+  "validation_precision": 0.9761224576813201,
+  "validation_recall": 0.9591101428631279,
+  "validation_f1": 0.9675415240268797,
+  "validation_fpr": 0.05
+}

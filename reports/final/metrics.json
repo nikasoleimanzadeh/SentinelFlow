@@ -1,0 +1,42 @@
+{
+  "binary": {
+    "accuracy": 0.8998566778409367,
+    "macro_f1": 0.8968665036982095,
+    "weighted_f1": 0.898643672608774,
+    "balanced_accuracy": 0.8917578323050837,
+    "threshold": 0.6267276406288147,
+    "roc_auc": 0.984806667803425,
+    "average_precision": 0.9888767289360574,
+    "false_positive_rate": 0.18827027027027027,
+    "recall": 0.9717859348804376,
+    "precision": 0.8634626315686313,
+    "tn": 30034,
+    "fp": 6966,
+    "fn": 1279,
+    "tp": 44053
+  },
+  "attack_only": {
+    "accuracy": 0.7799126444895438,
+    "macro_f1": 0.5664069751125921,
+    "weighted_f1": 0.8039348956750578,
+    "balanced_accuracy": 0.6139031823413785,
+    "top3_accuracy": 0.9280199417629931
+  },
+  "cascade": {
+    "accuracy": 0.7795389399018607,
+    "macro_f1": 0.5418401669115269,
+    "weighted_f1": 0.8058796503076658,
+    "balanced_accuracy": 0.6112587830644832
+  },
+  "group_disjoint_development": {
+    "train_rows": 76213,
+    "holdout_rows": 19259,
+    "shared_hashes": 0,
+    "macro_f1": 0.6432380232517958,
+    "balanced_accuracy": 0.6627795673342909,
+    "accuracy": 0.7870605950464717,
+    "training_seconds": 15.023123124148697
+  },
+  "m04_validation_macro_f1": 0.6586114458236609,
+  "official_test_rows": 82332
+}
